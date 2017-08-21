@@ -1,5 +1,8 @@
 ## Overview
-Welcome to the Loc_Alarmy Android app wiki!Loc_Alarmy is an open source android application which enables the user to schedule alarms and task reminders which are location aware.Loc_Alarmy is great for people who are travelling either on a holiday or on a business travel.It enables  to schedule alarms that will  ring only when the user is at a particular location(e.g If you want the alarm to ring only when you are home and not bother you when you are out of home on a holiday).Additionally it also acts as a task reminder which reminds the user of the tasks to perform when they enter or exit a location.Great for people who want to be reminded of their tasks when entering work or entering home. 
+
+Welcome to the Loc_Alarmy Android app wiki!
+
+Loc_Alarmy is an open source android application which enables the user to schedule alarms and task reminders which are location aware.Loc_Alarmy is great for people who are travelling either on a holiday or on a business travel.It enables  to schedule alarms that will  ring only when the user is at a particular location(e.g If you want the alarm to ring only when you are home and not bother you when you are out of home on a holiday).Additionally it also acts as a task reminder which reminds the user of the tasks to perform when they enter or exit a location.Great for people who want to be reminded of their tasks when entering work or entering home. 
 
 ## ScreenShots
 
