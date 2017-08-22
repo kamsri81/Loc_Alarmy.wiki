@@ -7,6 +7,13 @@ Loc_Alarmy is an open source android application which enables the user to sched
 Additionally it also acts as a task reminder which reminds the user of the tasks to perform when they enter or exit a location.Great for people who want to be reminded of their tasks when entering work or entering home. 
 
 ## ScreenShots
+[[/images/screenshot1.png|width=200px]]
+[[/images/screenshot1.png|width=200px]]
+[[/images/screenshot1.png|width=200px]]
+
+
+
+
 
 
 ## Features 
