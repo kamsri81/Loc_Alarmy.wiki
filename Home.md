@@ -16,14 +16,9 @@ Additionally it also acts as a task reminder which reminds the user of the tasks
 [[/images/screenshot4.png|width=200px]]
 [[/images/screenshot1.png|width=200px]]
 
-
-
-
-
-
 ## Features 
-* Tested to work on Android SDK 23 and higher.
-* Ability to select learning a user location using cellids or google play location services depending on the availability of interent connection .
+* Compiled and tested to work on Android SDK 23 and higher.
+* Ability to select learning a user location using cellids or google play location services depending on the availability of interent connection.
 * Ability to set location based alarms which trigger only when the specific conditions are met.
 * Configurable snooze times,Alarm volume,vibration enabling for individual alarms.
 * Ability to set task reminders when a region is entered or exited.
