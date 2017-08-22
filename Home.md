@@ -10,10 +10,10 @@ Additionally it also acts as a task reminder which reminds the user of the tasks
 [[/images/screenshot8.png|width=200px]]
 [[/images/screenshot7.png|width=200px]]
 [[/images/screenshot3.png|width=200px]]
+[[/images/screenshot2.png|width=200px]]
 [[/images/screenshot6.png|width=200px]]
 [[/images/screenshot5.png|width=200px]]
 [[/images/screenshot4.png|width=200px]]
-[[/images/screenshot2.png|width=200px]]
 [[/images/screenshot1.png|width=200px]]
 
 
