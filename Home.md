@@ -25,7 +25,7 @@ Additionally it also acts as a task reminder which reminds the user of the tasks
 * Configurable option to select the number of times to repeat the task reminder.
 
 ## Permission information
-        The application requires the following permissions .
+        The application requires the following permissions:
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
     <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
@@ -39,6 +39,11 @@ Additionally it also acts as a task reminder which reminds the user of the tasks
     <uses-permission android:name="android.permission.VIBRATE"/>
     <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES"/>
 
+## Code Logic
+* The Application consists of a main UI component and a remote service component .
+* The file "RemoteService.java" is the remote service component which acts as the location engine.
+* The other files form a part of the main UI component  which handles the interaction with the user.The main UI communicates   with the remote service to receive location updates via a client-server communication model.
+* The main UI component consists of several fragments to handle different tasks.The file "AddAreaFragment.java" handles creation and learning of a new area.The "AlarmListFragment.java" displays a list of created alarms.The "TaskReminderFragment.java" handles creation of different task reminders.
 
 
 
