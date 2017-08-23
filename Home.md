@@ -44,6 +44,9 @@ Additionally it also acts as a task reminder which reminds the user of the tasks
 * The file "RemoteService.java" is the remote service component which acts as the location engine.
 * The other files form a part of the main UI component  which handles the interaction with the user.The main UI communicates   with the remote service to receive location updates via a client-server communication model.
 * The main UI component consists of several fragments to handle different tasks.The file "AddAreaFragment.java" handles creation and learning of a new area.The "AlarmListFragment.java" displays a list of created alarms.The "TaskReminderFragment.java" handles creation of different task reminders.
+* Once an alarm is trigged by the alarm manager it is received in the onReceive() of "AlarmReceiver.java".
+* The file "SetAlarmActivity.java" shows the settings for the creation of a new alarm.
+
 
 
 
